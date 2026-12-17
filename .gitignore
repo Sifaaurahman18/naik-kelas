@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.env*
+.DS_Store
+*.pem
+*.log
+*.tsbuildinfo
+.agents/
+.claude/
+.cursor/
+.devin/
+AGENTS.md
+audit-reports/
+NAIK_KELAS_AUDIT.md
+NAIK_KELAS_ROADMAP.md
